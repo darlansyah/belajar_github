@@ -1,3 +1,4 @@
 Nama  : Darlan
 Staff : IT TIKI
 umur  : 30th
+asal  : kendari
