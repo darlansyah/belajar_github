@@ -2,3 +2,5 @@ Nama  : Darlan
 Staff : IT TIKI
 umur  : 30th
 asal  : kendari
+alumni : jogja
+universitas = upn 
